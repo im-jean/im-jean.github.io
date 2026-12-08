@@ -1,0 +1,61 @@
+/* Importamos las variables y el estilo base */
+@import url('main-style.css');
+
+/* ==========================================================================
+   Estilos para Secciones Independientes (Diario / Blog y Proyectos)
+   ========================================================================== */
+.contenedor-seccion {
+  max-width: 65ch;
+  margin: 20px auto;
+  padding: 0 15px;
+}
+
+.titulo-pagina {
+  color: var(--marca-principal);
+  border-bottom: 2px solid var(--borde-suave);
+  padding-bottom: 5px;
+  margin-bottom: 20px;
+}
+
+/* Tarjetas para entradas de Diario y Proyectos */
+.tarjeta-contenido {
+  background-color: var(--bg-secundario);
+  border-radius: 1rem;
+  padding: 15px;
+  margin-bottom: 15px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+
+  .meta-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 0.9rem;
+    color: var(--texto-suave);
+    margin-bottom: 10px;
+
+    .etiqueta-cat {
+      background-color: var(--cat-diario);
+      color: var(--texto-invertido);
+      padding: 3px 10px;
+      border-radius: 12px;
+      font-weight: bold;
+      font-size: 0.8rem;
+    }
+  }
+
+  h2 {
+    margin: 0 0 10px 0;
+    color: var(--marca-interactiva);
+  }
+
+  p {
+    margin: 0;
+    line-height: 1.5;
+    color: var(--texto-principal);
+  }
+}
+
+/* Variación de etiqueta para la sección de proyectos */
+.etiqueta-proyecto {
+  background-color: var(--cat-proyectos) !important;
+}

@@ -1,0 +1,170 @@
+/* ==========================================================================
+   1. Variables Globales y Reset
+   ========================================================================== */
+:root {
+  /* Superficies (Fondos) */
+  --bg-principal: #fbf5ee;
+  --bg-secundario: #f1e3d3;
+  --bg-acento-rosa: #eed3d1;
+  --bg-acento-salvia: #dce5dc;
+
+  /* Textos */
+  --texto-principal: #3b2f2f;
+  --texto-suave: #6b5a55;
+  --texto-invertido: #fbf5ee;
+
+  /* Marca y Acentos */
+  --marca-principal: #7d3846;
+  --marca-interactiva: #9c4a5a;
+  --marca-secundaria: #56705f;
+  --acento-calido: #e0a458;
+
+  /* Bordes */
+  --borde-suave: #e0cdb8;
+  --borde-fuerte: #000000;
+
+  /* Categorías */
+  --cat-proyectos: #a8522f;
+  --cat-diario: #3f5673;
+  --cat-fotos: #7a6389;
+
+  /* Tipografía */
+  --fuente-principal: 'Space Grotesk', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background-color: var(--bg-principal);
+  font-family: var(--fuente-principal);
+  color: var(--texto-principal);
+}
+
+a {
+  text-decoration: none;
+}
+
+/* ==========================================================================
+   2. Barra de Navegación (Compartida)
+   ========================================================================== */
+.barra-nav {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.2rem;
+  background-color: var(--bg-acento-rosa);
+  border-bottom: 2px solid var(--borde-suave);
+  padding: 0.3rem;
+
+  .btn-inicio {
+    font-size: 2rem;
+    font-weight: bold;
+    color: var(--marca-interactiva);
+
+    .btn-inicio-deco {
+      color: var(--acento-calido);
+    }
+  }
+
+  .btns-info {
+    display: flex;
+    gap: 15px;
+
+    a {
+      color: var(--marca-secundaria);
+      font-size: 1.1rem;
+      font-weight: 500;
+      transition: color 0.1s ease;
+
+      &:hover {
+        color: var(--marca-principal);
+      }
+    }
+  }
+}
+
+/* ==========================================================================
+   3. Estilos de la Página de Inicio (index.html)
+   ========================================================================== */
+.inicio {
+  .introduccion .perfil {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    margin-top: 20px;
+
+    .imagen-perfil {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      border: 3px solid var(--cat-fotos);
+    }
+
+    .saludo-perfil {
+      margin-bottom: 0;
+      font-weight: bold;
+      color: var(--marca-secundaria);
+    }
+
+    .nombre-perfil {
+      margin: 0 auto;
+      font-weight: bold;
+      color: var(--marca-principal);
+    }
+
+    .info-perfil {
+      margin-top: 0;
+      max-width: 60ch;
+      text-align: center;
+      color: var(--texto-principal);
+    }
+  }
+
+  .tarjeta-general {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 10px;
+    padding: 10px;
+    border-radius: 1rem;
+    background-color: var(--bg-secundario);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+
+    .primera-seccion {
+      border-bottom: 1px solid var(--borde-suave);
+
+      h2 {
+        margin-bottom: 5px;
+        color: var(--marca-interactiva);
+      }
+    }
+
+    .segunda-seccion {
+      max-width: 65ch;
+
+      p {
+        color: var(--texto-principal);
+      }
+    }
+  }
+}
+
+@keyframes aparecer-suave {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+main {
+  animation: aparecer-suave 0.25s ease-out;
+}
